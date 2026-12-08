@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>My Attendance | NORSU</title><link rel="stylesheet" href="student.css"></head><body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">N</div><div><h2>NORSU</h2><p>RFID Attendance System</p></div></div>
+  <div class="profile"><div class="avatar">S</div><h3>Student Name</h3><p>BS Information Technology</p></div>
+  <nav><a href="student-dashboard.html">▦ Dashboard</a><a class="active" href="student-attendance.html">▤ My Attendance</a><a href="student-subjects.html">▣ My Subjects</a><a href="student-notifications.html">♧ Notifications <span class="count">2</span></a><a href="student-settings.html">⚙ Settings</a></nav>
+  <a class="logout" href="login.html">↪ Logout</a>
+</aside>
+<div class="main"><header><button class="menu-btn" aria-label="Open menu" onclick="toggleMenu()">☰</button><div><h2>My Attendance</h2><p>View your attendance records</p></div></header>
+<main><section class="panel"><h3>Attendance History</h3>
+  <div class="filters"><input type="date" aria-label="Filter by date"><select aria-label="Filter by subject"><option>All Subjects</option><option>Database Management</option><option>Web Development</option><option>Networking</option></select><select aria-label="Filter by status"><option>All Status</option><option>Present</option><option>Late</option><option>Absent</option></select></div>
+  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Subject</th><th>Time In</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Dec 08, 2026</td><td>Database Management</td><td>8:02 AM</td><td><span class="status present">Present</span></td></tr>
+    <tr><td>Dec 07, 2026</td><td>Networking</td><td>10:18 AM</td><td><span class="status late">Late</span></td></tr>
+    <tr><td>Dec 06, 2026</td><td>Web Development</td><td>1:05 PM</td><td><span class="status present">Present</span></td></tr>
+    <tr><td>Dec 05, 2026</td><td>Database Management</td><td>—</td><td><span class="status absent">Absent</span></td></tr>
+    <tr><td>Dec 04, 2026</td><td>Networking</td><td>10:01 AM</td><td><span class="status present">Present</span></td></tr>
+  </tbody></table></div>
+</section></main></div><script src="student.js"></script></body></html>

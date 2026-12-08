@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | NORSU Instructor Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="logo">N</div>
+            <h2>NORSU</h2>
+            <p>RFID Attendance System</p>
+        </div>
+
+        <div class="profile">
+            <div class="avatar">MS</div>
+            <div>
+                <strong>Prof. Maria Santos</strong>
+                <span>Instructor</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a class="nav-link " href="index.html"><span>▦</span>Dashboard</a>
+            <a class="nav-link " href="subject.html"><span>▣</span>Subject</a>
+            <a class="nav-link active" href="settings.html"><span>⚙</span>Settings</a>
+        </nav>
+
+        <a class="nav-link logout" href="login.html"><span>↪</span>Logout</a>
+        <div class="sidebar-note">NORSU • Bais City Campus</div>
+    </aside>
+    <div class="sidebar-overlay"></div>
+
+    <main class="main">
+        <header class="topbar">
+            <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
+            <div class="topbar-right">
+                <span class="date">November 29, 2026</span>
+                <div class="mini-avatar">MS</div>
+            </div>
+        </header>
+
+        <div class="content">
+            <div class="page-title-row">
+                <div>
+                    <p class="eyebrow">ACCOUNT</p>
+                    <h1>Settings</h1>
+                    <p class="muted">Manage your instructor account information.</p>
+                </div>
+            </div>
+
+            <section class="panel settings-card">
+                <div class="settings-heading">
+                    <div class="avatar large">MS</div>
+                    <div>
+                        <h2>Instructor Profile</h2>
+                        <p class="muted">Your account details</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <label>Full Name<input type="text" value="Prof. Maria Santos"></label>
+                    <label>Email Address<input type="email" value="maria.santos@norsu.edu.ph"></label>
+                    <label>Department<input type="text" value="College of Arts and Sciences"></label>
+                    <label>Username<input type="text" value="m.santos"></label>
+                </div>
+
+                <div class="form-actions">
+                    <button class="primary-button" type="button">Update Profile</button>
+                </div>
+            </section>
+
+            <section class="panel settings-card">
+                <h2>Change Password</h2>
+                <p class="muted">Update your password to keep your account secure.</p>
+
+                <div class="form-grid" style="margin-top:18px">
+                    <label>Current Password<input type="password" placeholder="Enter current password"></label>
+                    <label>New Password<input type="password" placeholder="Enter new password"></label>
+                </div>
+
+                <div class="form-actions">
+                    <button class="primary-button" type="button">Change Password</button>
+                </div>
+            </section>
+
+            <section class="panel settings-card">
+                <h2>Attendance File Location</h2>
+                <p class="muted">Set the folder used for attendance report exports.</p>
+
+                <label style="margin-top:16px">USB / Export Folder<input type="text" placeholder="e.g. E:\NORSU_Attendance"></label>
+
+                <div class="form-actions">
+                    <button class="secondary-button" type="button">Save Location</button>
+                </div>
+
+                <p class="form-note">Folder access and saving require backend or desktop-app support.</p>
+            </section>
+        </div>
+
+        <footer>© 2026 NORSU RFID Attendance System · Instructor Portal</footer>
+    </main>
+
+    <script>
+        const menuButton = document.getElementById("menuButton");
+        const overlay = document.querySelector(".sidebar-overlay");
+
+        function closeMenu() {
+            document.body.classList.remove("menu-open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open menu");
+            menuButton.textContent = "☰";
+        }
+
+        menuButton.addEventListener("click", function () {
+            const isOpen = document.body.classList.toggle("menu-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+            menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+            menuButton.textContent = isOpen ? "✕" : "☰";
+        });
+
+        overlay.addEventListener("click", closeMenu);
+
+        document.querySelectorAll(".navigation .nav-link, .logout").forEach(function (link) {
+            link.addEventListener("click", closeMenu);
+        });
+
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 1024) closeMenu();
+        });
+    </script>
+
+</body>
+</html>

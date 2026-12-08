@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard | NORSU</title>
+<link rel="stylesheet" href="student.css">
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">N</div><div><h2>NORSU</h2><p>RFID Attendance System</p></div></div>
+  <div class="profile"><div class="avatar">S</div><h3>Student Name</h3><p>BS Information Technology</p></div>
+  <nav>
+    <a class="active" href="student-dashboard.html">▦ Dashboard</a>
+    <a href="student-attendance.html">▤ My Attendance</a>
+    <a href="student-subjects.html">▣ My Subjects</a>
+    <a href="student-notifications.html">♧ Notifications <span class="count">2</span></a>
+    <a href="student-settings.html">⚙ Settings</a>
+  </nav>
+  <a class="logout" href="login.html">↪ Logout</a>
+</aside>
+<div class="main">
+<header><button class="menu-btn" aria-label="Open menu" onclick="toggleMenu()">☰</button><div><h2>Student Dashboard</h2><p>Welcome back, Student!</p></div><a class="bell" href="student-notifications.html">♧</a></header>
+<main>
+  <h2 class="section-title">Attendance Overview</h2>
+  <div class="stats">
+    <div class="stat-card"><p>Total Subjects</p><h2>5</h2></div>
+    <div class="stat-card"><p>Present</p><h2 class="green">42</h2></div>
+    <div class="stat-card"><p>Late</p><h2 class="orange">3</h2></div>
+    <div class="stat-card"><p>Absent</p><h2 class="red">2</h2></div>
+  </div>
+  <div class="dashboard-grid">
+    <section class="panel"><h3>Recent Attendance</h3><div class="table-wrap"><table>
+      <thead><tr><th>Date</th><th>Subject</th><th>Time</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Dec 08, 2026</td><td>Database Management</td><td>8:02 AM</td><td><span class="status present">Present</span></td></tr>
+        <tr><td>Dec 07, 2026</td><td>Networking</td><td>10:18 AM</td><td><span class="status late">Late</span></td></tr>
+        <tr><td>Dec 06, 2026</td><td>Web Development</td><td>1:05 PM</td><td><span class="status present">Present</span></td></tr>
+      </tbody>
+    </table></div><a class="view-link" href="student-attendance.html">View All Attendance →</a></section>
+    <section class="panel"><h3>Notifications</h3>
+      <div class="notice warning"><strong>Attendance Reminder</strong><p>You have reached 3 consecutive absences in one subject. Please contact your instructor.</p><small>December 08, 2026</small></div>
+      <div class="notice"><strong>Attendance Updated</strong><p>Your attendance record has been updated.</p><small>December 07, 2026</small></div>
+      <a class="view-link" href="student-notifications.html">View All Notifications →</a>
+    </section>
+  </div>
+  <section class="panel subjects-preview"><h3>My Subjects</h3>
+    <div class="subject-row"><div><strong>IT 301 - Database Management</strong><p>Instructor: Prof. Maria Santos</p></div><span>8:00 AM - 9:00 AM</span></div>
+    <div class="subject-row"><div><strong>IT 302 - Web Development</strong><p>Instructor: Prof. Juan Dela Cruz</p></div><span>1:00 PM - 2:00 PM</span></div>
+    <div class="subject-row"><div><strong>IT 303 - Networking</strong><p>Instructor: Prof. Ana Reyes</p></div><span>10:00 AM - 11:00 AM</span></div>
+    <a class="view-link" href="student-subjects.html">View All Subjects →</a>
+  </section>
+</main>
+</div>
+<script src="student.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Settings | NORSU</title><link rel="stylesheet" href="student.css"></head><body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">N</div><div><h2>NORSU</h2><p>RFID Attendance System</p></div></div>
+  <div class="profile"><div class="avatar">S</div><h3>Student Name</h3><p>BS Information Technology</p></div>
+  <nav><a href="student-dashboard.html">▦ Dashboard</a><a href="student-attendance.html">▤ My Attendance</a><a href="student-subjects.html">▣ My Subjects</a><a href="student-notifications.html">♧ Notifications <span class="count">2</span></a><a class="active" href="student-settings.html">⚙ Settings</a></nav>
+  <a class="logout" href="login.html">↪ Logout</a>
+</aside>
+<div class="main"><header><button class="menu-btn" aria-label="Open menu" onclick="toggleMenu()">☰</button><div><h2>Settings</h2><p>Manage your account information</p></div></header>
+<main>
+  <section class="panel"><h3>Student Information</h3><div class="settings-form">
+    <label>Full Name<input type="text" value="Student Name"></label>
+    <label>Student ID<input type="text" value="2026-00000" readonly></label>
+    <label>Department<input type="text" value="College of Arts and Sciences" readonly></label>
+    <label>Program<input type="text" value="BS Information Technology" readonly></label>
+    <label>Email Address<input type="email" placeholder="Enter email address"></label>
+    <button type="button" class="primary-btn" onclick="alert('This sample button is not connected to a database yet.')">Save Changes</button>
+  </div></section>
+  <section class="panel"><h3>Change Password</h3><div class="settings-form">
+    <label>Current Password<input type="password" placeholder="Current password"></label>
+    <label>New Password<input type="password" placeholder="New password"></label>
+    <label>Confirm New Password<input type="password" placeholder="Confirm new password"></label>
+    <button type="button" class="primary-btn" onclick="alert('This sample button is not connected to a database yet.')">Update Password</button>
+  </div></section>
+</main></div><script src="student.js"></script></body></html>
